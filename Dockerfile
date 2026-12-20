@@ -1,9 +1,9 @@
-FROM hetsh/alpine:20261128-1
-ARG LAST_UPGRADE="2026-12-13T16:08:01+01:00"
+FROM hetsh/alpine:20261128-2
+ARG LAST_UPGRADE="2026-12-20T13:27:42+01:00"
 RUN apk upgrade --no-cache && \
     apk add --no-cache \
-        php85=8.5.13-r0 \
-        php85-fpm=8.5.13-r0
+        php85=8.5.14-r0 \
+        php85-fpm=8.5.14-r0
 
 # App user
 ARG APP_USER="http"
